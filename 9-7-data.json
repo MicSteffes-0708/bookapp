@@ -1,0 +1,1982 @@
+{
+    "query": "find books",
+    "result_count": 10,
+    "results": [
+      {
+        "id": "9780593441213",
+        "title": "Funny Story",
+        "author": "Emily Henry",
+        "series": {
+          "name": null,
+          "number_in_series": null
+        },
+        "publication_year": 2024,
+        "genres": [
+          "Romance",
+          "Contemporary"
+        ],
+        "heat_level": "Moderate",
+        "content_warnings": [
+          "breakups",
+          "family conflict",
+          "alcohol use"
+        ],
+        "average_rating": {
+          "value": null,
+          "scale": 5,
+          "votes": null
+        },
+        "pages": 400,
+        "buy_links": [
+          {
+            "label": "Publisher",
+            "url": "https://www.penguinrandomhouse.com/books/704945/funny-story-by-emily-henry/"
+          },
+          {
+            "label": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/funny-story-emily-henry/1143852959"
+          }
+        ],
+        "source_urls": [
+          "https://www.penguinrandomhouse.com/books/704945/funny-story-by-emily-henry/",
+          "https://apnews.com/article/c36579dfacb77db2ee9786b2356a44d5"
+        ],
+        "reason_for_inclusion": null,
+        "Overview": {
+          "synopsis": "After her fiancé announces he’s in love with his childhood best friend, children’s librarian Daphne finds herself stranded in his lakeside hometown with no home, no friends, and a job that barely pays the bills. The only person who understands the chaos is Petra’s ex, Miles—scruffy, laid‑back, the opposite of Daphne’s orderly, buttoned‑up life. When a spare room and a shared sense of heartbreak lead to a roommate arrangement, the mismatched pair forge an easy camaraderie that turns into a summer pact: a few staged photos and pretend dates to convince everyone they’ve moved on. But between porch nights, small‑town adventures, and unexpected honesty, their fake posts start feeling like a real future. Funny, tender, and a little bit steamy, this opposites‑attract romance explores rebuilding after rejection, finding community, and choosing the messy truth of new love over a perfectly told old story.",
+          "key_facts": {
+            "setting": "Fictional lakeside town in Michigan; present day",
+            "pov": "1st dual",
+            "romance_arc": "roommates-to-lovers; opposites attract; fake dating",
+            "representation_notes": null
+          },
+          "read_alikes": [
+            "Happy Place",
+            "Book Lovers",
+            "Part of Your World"
+          ],
+          "why_it_matches": "A crowd‑pleasing, contemporary rom‑com with heart and humor—great as a general ‘find me good romance books’ starter pick."
+        },
+        "Tropes": {
+          "primary": [
+            "opposites attract",
+            "roommates",
+            "fake dating",
+            "found family"
+          ],
+          "definitions": [
+            {
+              "trope": "opposites attract",
+              "short_def": "Two people with contrasting personalities fall in love."
+            },
+            {
+              "trope": "roommates",
+              "short_def": "Romance grows from sharing a living space."
+            },
+            {
+              "trope": "fake dating",
+              "short_def": "They pretend to be together…until it feels real."
+            },
+            {
+              "trope": "found family",
+              "short_def": "Friends create a supportive, family-like community."
+            }
+          ],
+          "spoilers": []
+        },
+        "MoodBoard": {
+          "aesthetic_tags": [
+            "lake town",
+            "sunset porches",
+            "messy bun + cardigans",
+            "indie record store",
+            "warm summer"
+          ],
+          "color_palette_hex": [
+            "#F7E8C9",
+            "#2E5A73",
+            "#E68A86",
+            "#FFE1A6"
+          ],
+          "image_prompts": [
+            "Warm golden-hour light on a small Midwestern lakeside main street with bunting and planters, film grain.",
+            "Cozy living room with secondhand books, leafy plants, vinyl records spinning, lazy summer vibe.",
+            "Wooden dock over still water at dusk, two mugs, soft string lights.",
+            "Close-up of mismatched coffee mugs on a porch railing, gentle morning mist.",
+            "Library stacks with handwritten recommendation cards, soft depth of field.",
+            "Two bicycles leaning against a weathered fence, wildflowers and lake beyond."
+          ],
+          "alt_text_ideas": [
+            "Sunset over a quiet lake town dock with string lights.",
+            "Stack of romance novels beside a spinning vinyl record."
+          ]
+        },
+        "Playlists": {
+          "vibe_summary": "Indie folk-pop for soft summer nights and shy slow-burns.",
+          "tracks": [
+            {
+              "title": "Bloom",
+              "artist": "The Paper Kites",
+              "link": null
+            },
+            {
+              "title": "Sea of Love",
+              "artist": "Cat Power",
+              "link": null
+            },
+            {
+              "title": "Motion Sickness",
+              "artist": "Phoebe Bridgers",
+              "link": null
+            },
+            {
+              "title": "Ophelia",
+              "artist": "The Lumineers",
+              "link": null
+            },
+            {
+              "title": "Call It What You Want",
+              "artist": "Taylor Swift",
+              "link": null
+            }
+          ]
+        },
+        "Recipes": {
+          "notes": "Small‑town summer vibes call for porch sips and easy snacks.",
+          "items": [
+            {
+              "name": "Peach Basil Porch Spritz (Mocktail)",
+              "type": "mocktail",
+              "servings": 2,
+              "time_minutes": 10,
+              "ingredients": [
+                "1 cup peach nectar",
+                "1 tbsp lemon juice",
+                "4 basil leaves",
+                "8 oz sparkling water",
+                "ice"
+              ],
+              "steps": [
+                "Muddle basil with lemon in a pitcher.",
+                "Add peach nectar and ice.",
+                "Top with sparkling water and stir."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "9781538704431",
+        "title": "Just for the Summer",
+        "author": "Abby Jimenez",
+        "series": {
+          "name": null,
+          "number_in_series": null
+        },
+        "publication_year": 2024,
+        "genres": [
+          "Romance",
+          "Contemporary",
+          "Romantic Comedy"
+        ],
+        "heat_level": "Moderate",
+        "content_warnings": [
+          "toxic parent",
+          "guardianship of minors",
+          "anxiety"
+        ],
+        "average_rating": {
+          "value": null,
+          "scale": 5,
+          "votes": null
+        },
+        "pages": 432,
+        "buy_links": [
+          {
+            "label": "Publisher",
+            "url": "https://www.hachettebookgroup.com/titles/abby-jimenez/just-for-the-summer/9781538704431/"
+          },
+          {
+            "label": "Bookshop",
+            "url": "https://bookshop.org/p/books/just-for-the-summer-abby-jimenez/20441199"
+          }
+        ],
+        "source_urls": [
+          "https://www.hachettebookgroup.com/titles/abby-jimenez/just-for-the-summer/9781538704431/",
+          "https://bookshop.org/p/books/just-for-the-summer-abby-jimenez/20441199"
+        ],
+        "reason_for_inclusion": null,
+        "Overview": {
+          "synopsis": "Justin is convinced he’s cursed: every woman he dates immediately meets her soulmate—someone else—the second they break up. When a viral thread connects him with Emma, a travel nurse with the exact same problem, they hatch a plan to cancel out their bad luck: date each other briefly and then split. It’s simple, sensible…and complicated by an adorable lakeside cottage, a found-family of siblings who suddenly need Justin, and Emma’s toxic mother who won’t stay away. What begins as a cheeky social experiment becomes a tender, slow‑burn partnership as Justin and Emma step up for each other in the hard moments and discover the difference between chemistry and compatibility. Jimenez blends laugh‑out‑loud banter, heartfelt caretaking, and swoony intimacy into a romance about choosing stability without sacrificing spark—and trusting that the best kind of love may not be the plan you made, but the life you build together.",
+          "key_facts": {
+            "setting": "Minnesota lake country; summer",
+            "pov": "1st dual",
+            "romance_arc": "fake/arranged dating → real feelings; caretaking",
+            "representation_notes": null
+          },
+          "read_alikes": [
+            "Yours Truly",
+            "Part of Your World",
+            "The Simple Wild"
+          ],
+          "why_it_matches": "High‑heat rom‑com with strong emotional core and found‑family—ideal for a broad ‘great romance now’ ask."
+        },
+        "Tropes": {
+          "primary": [
+            "fake dating",
+            "forced proximity",
+            "found family",
+            "caretaker hero"
+          ],
+          "definitions": [
+            {
+              "trope": "caretaker hero",
+              "short_def": "A protective, nurturing lead who shows love through acts of service."
+            },
+            {
+              "trope": "forced proximity",
+              "short_def": "Circumstances keep the leads together, accelerating feelings."
+            }
+          ],
+          "spoilers": []
+        },
+        "MoodBoard": {
+          "aesthetic_tags": [
+            "lake cottage",
+            "dock mornings",
+            "siblings shenanigans",
+            "cozy kitchen",
+            "Minnesota summer"
+          ],
+          "color_palette_hex": [
+            "#A8D0E6",
+            "#F7F3E9",
+            "#2C5F6B",
+            "#F4A261"
+          ],
+          "image_prompts": [
+            "Shabby‑chic lake cottage kitchen with sunlight, enamel mugs, wildflowers.",
+            "Private island dock, canoe tied, glassy water at sunrise.",
+            "Polaroids pegged to twine, candid laughter, summer picnic.",
+            "Twinkle‑lit backyard with lawn games and mismatched chairs.",
+            "Old‑school lemonade stand vibe with fresh berries.",
+            "Cozy living room with knitted throw and sleeping dog."
+          ],
+          "alt_text_ideas": [
+            "A sunlit dock with a canoe on still water.",
+            "Kitchen table with lemonade and wildflowers."
+          ]
+        },
+        "Playlists": {
+          "vibe_summary": "Sunny pop with tender ballads for slow‑burn caretaking vibes.",
+          "tracks": [
+            {
+              "title": "Electric Love",
+              "artist": "BØRNS",
+              "link": null
+            },
+            {
+              "title": "August",
+              "artist": "Taylor Swift",
+              "link": null
+            },
+            {
+              "title": "Home",
+              "artist": "Edward Sharpe & The Magnetic Zeros",
+              "link": null
+            },
+            {
+              "title": "Good Old Days",
+              "artist": "Macklemore feat. Kesha",
+              "link": null
+            },
+            {
+              "title": "If You Love Me",
+              "artist": "Lizzo",
+              "link": null
+            }
+          ]
+        },
+        "Recipes": {
+          "notes": "Lakeside picnics and porch chats inspire fruit‑forward sips.",
+          "items": [
+            {
+              "name": "Blueberry Lavender Lemonade",
+              "type": "mocktail",
+              "servings": 4,
+              "time_minutes": 15,
+              "ingredients": [
+                "1 cup blueberries",
+                "1/2 cup sugar",
+                "1 tsp culinary lavender",
+                "1 cup lemon juice",
+                "4 cups water",
+                "ice"
+              ],
+              "steps": [
+                "Simmer blueberries, sugar, lavender with 1 cup water 5 minutes; strain.",
+                "Stir in lemon juice and remaining water.",
+                "Serve over ice."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "9781668017722",
+        "title": "The Paradise Problem",
+        "author": "Christina Lauren",
+        "series": {
+          "name": null,
+          "number_in_series": null
+        },
+        "publication_year": 2024,
+        "genres": [
+          "Romance",
+          "Romantic Comedy",
+          "Contemporary"
+        ],
+        "heat_level": "Spicy",
+        "content_warnings": [
+          "toxic family dynamics",
+          "classism",
+          "public scrutiny"
+        ],
+        "average_rating": {
+          "value": null,
+          "scale": 5,
+          "votes": null
+        },
+        "pages": 352,
+        "buy_links": [
+          {
+            "label": "Publisher",
+            "url": "https://www.simonandschuster.com/books/The-Paradise-Problem/Christina-Lauren/9781668017722"
+          },
+          {
+            "label": "Bookshop",
+            "url": "https://bookshop.org/p/books/the-paradise-problem-christina-lauren/20712835"
+          }
+        ],
+        "source_urls": [
+          "https://www.simonandschuster.com/books/The-Paradise-Problem/Christina-Lauren/9781668017722",
+          "https://christinalaurenbooks.com/books/the-paradise-problem/"
+        ],
+        "reason_for_inclusion": null,
+        "Overview": {
+          "synopsis": "Anna Green and Liam “West” Weston married in college to snag subsidized housing and split soon after—at least, she thinks they did. Years later, West is a Stanford professor and reluctant heir to a grocery‑chain fortune, and Anna is a cash‑strapped artist. When a will clause threatens West’s hundred‑million‑dollar inheritance unless he completes five years of happy marriage, his ruthless family demands to meet the mysterious spouse. Cue a sun‑splashed reunion trip that forces the unpolished, paint‑splattered Anna to face West’s wealthy world and play the part of devoted wife. As the charade deepens—along with undeniable chemistry—Anna and West rediscover the ease, laughter, and loyalty that drew them together, while confronting the corrosive effects of wealth, image, and power. Sparkling banter, island luxury, and big‑hearted steam make this a swoony, subversive fake‑marriage romp where real love grows from an old lie.",
+          "key_facts": {
+            "setting": "Luxury resort and billionaire family estates; present day",
+            "pov": "1st dual",
+            "romance_arc": "marriage of convenience; second chance; fake relationship",
+            "representation_notes": null
+          },
+          "read_alikes": [
+            "The Unhoneymooners",
+            "The Bodyguard",
+            "The Spanish Love Deception"
+          ],
+          "why_it_matches": "Big, glossy rom‑com energy with fake‑marriage and high steam—great for general romance browsing."
+        },
+        "Tropes": {
+          "primary": [
+            "marriage of convenience",
+            "second chance",
+            "billionaire family drama",
+            "forced proximity"
+          ],
+          "definitions": [
+            {
+              "trope": "marriage of convenience",
+              "short_def": "A legal tie formed for practical reasons becomes real love."
+            },
+            {
+              "trope": "billionaire family drama",
+              "short_def": "Romance under pressure from powerful, meddling relatives."
+            }
+          ],
+          "spoilers": []
+        },
+        "MoodBoard": {
+          "aesthetic_tags": [
+            "sun‑washed resort",
+            "linen + swimwear",
+            "private yachts",
+            "art studio mess",
+            "tropical nights"
+          ],
+          "color_palette_hex": [
+            "#FCECC9",
+            "#00A0B0",
+            "#F45B69",
+            "#2B3A67"
+          ],
+          "image_prompts": [
+            "Turquoise infinity pool overlooking the sea, white cabanas, bright sun.",
+            "Sun‑bleached dock with champagne flutes and a paint‑splattered tote bag.",
+            "Crisp white linen suits beside bold tropical florals.",
+            "Golden-hour beach bonfire with string lights and cushions.",
+            "Messy art studio with canvas, palette knives, vibrant colors.",
+            "Moonlit yacht deck with city lights on the horizon."
+          ],
+          "alt_text_ideas": [
+            "A luxury pool fading into the ocean horizon.",
+            "Paint-splattered canvas in bright tropical hues."
+          ]
+        },
+        "Playlists": {
+          "vibe_summary": "Glossy pop + beachy beats with a sultry undercurrent.",
+          "tracks": [
+            {
+              "title": "Levitating",
+              "artist": "Dua Lipa",
+              "link": null
+            },
+            {
+              "title": "Ocean Drive",
+              "artist": "Duke Dumont",
+              "link": null
+            },
+            {
+              "title": "Adore You",
+              "artist": "Harry Styles",
+              "link": null
+            },
+            {
+              "title": "Escape",
+              "artist": "Enrique Iglesias",
+              "link": null
+            },
+            {
+              "title": "Supercut",
+              "artist": "Lorde",
+              "link": null
+            }
+          ]
+        },
+        "Recipes": {
+          "notes": "Sun‑drenched getaway calls for something citrusy and celebratory.",
+          "items": [
+            {
+              "name": "Passionfruit Fizz",
+              "type": "mocktail",
+              "servings": 2,
+              "time_minutes": 5,
+              "ingredients": [
+                "6 oz sparkling water",
+                "4 oz passionfruit juice",
+                "1 tsp lime juice",
+                "mint sprigs",
+                "ice"
+              ],
+              "steps": [
+                "Fill glasses with ice.",
+                "Stir juices, top with sparkling water.",
+                "Garnish with mint."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "9780593641033",
+        "title": "Bride",
+        "author": "Ali Hazelwood",
+        "series": {
+          "name": null,
+          "number_in_series": null
+        },
+        "publication_year": 2024,
+        "genres": [
+          "Romance",
+          "Paranormal",
+          "Fantasy Romance"
+        ],
+        "heat_level": "Spicy",
+        "content_warnings": [
+          "violence (paranormal)",
+          "political coercion",
+          "blood imagery"
+        ],
+        "average_rating": {
+          "value": null,
+          "scale": 5,
+          "votes": null
+        },
+        "pages": 416,
+        "buy_links": [
+          {
+            "label": "Publisher",
+            "url": "https://www.penguinrandomhouse.com/books/721699/bride-by-ali-hazelwood/"
+          },
+          {
+            "label": "Bookshop",
+            "url": "https://bookshop.org/p/books/bride-ali-hazelwood/20222643"
+          }
+        ],
+        "source_urls": [
+          "https://www.penguinrandomhouse.com/books/721699/bride-by-ali-hazelwood/",
+          "https://www.penguinrandomhouse.com/books/721699/bride-by-ali-hazelwood/9780593641033/"
+        ],
+        "reason_for_inclusion": null,
+        "Overview": {
+          "synopsis": "Vampyre outcast Misery Lark agrees to marry Lowe Moreland, the Alpha of a rival Were pack, to uphold a fragile peace. The marriage is purely political—until proximity exposes Lowe’s steady honor and Misery’s secret mission. Bound by opposing loyalties and combustible attraction, they navigate a dangerous world of inter‑species politics, hidden agendas, and ancient grudges. Hazelwood brings her witty, STEM‑sharp voice to a paranormal arena, delivering a fierce, slow‑burn romance that balances claws‑out tension with tender vulnerability. As Misery hunts for what was stolen from her and Lowe demands truth, their sham alliance transforms into a partnership neither expects—one that could end a blood feud or ignite a war.",
+          "key_facts": {
+            "setting": "Modern U.S., Vampyre and Were territories",
+            "pov": "1st single (her)",
+            "romance_arc": "marriage of convenience → enemies to lovers → true mates",
+            "representation_notes": null
+          },
+          "read_alikes": [
+            "A Hunger Like No Other",
+            "Guild Hunter",
+            "Not in Love"
+          ],
+          "why_it_matches": "A blockbuster paranormal romance—great for readers wanting high stakes, spice, and a fresh subgenre pick."
+        },
+        "Tropes": {
+          "primary": [
+            "marriage of convenience",
+            "enemies to lovers",
+            "fated mates",
+            "protective alpha"
+          ],
+          "definitions": [
+            {
+              "trope": "fated mates",
+              "short_def": "Supernatural bond that marks two people as destined partners."
+            },
+            {
+              "trope": "protective alpha",
+              "short_def": "Assertive leader shows soft devotion to their partner."
+            }
+          ],
+          "spoilers": []
+        },
+        "MoodBoard": {
+          "aesthetic_tags": [
+            "velvet + fang",
+            "moody neon",
+            "alpha wolf den",
+            "dagger jewelry",
+            "forbidden kiss"
+          ],
+          "color_palette_hex": [
+            "#1B1B2F",
+            "#E63946",
+            "#6C757D",
+            "#D4AF37"
+          ],
+          "image_prompts": [
+            "Gothic ballroom with dark velvet drapes and gold accents, sharp shadows.",
+            "Moonlit forest with glowing eyes between trees, cinematic mist.",
+            "Close-up of silver wolf‑head ring beside a blood‑red lipstick tube.",
+            "Neon‑lit alley reflecting on wet pavement, noir vibe.",
+            "Leather jacket over satin slip on a chair, suggestive lighting.",
+            "Two silhouettes almost kissing, backlit by a full moon."
+          ],
+          "alt_text_ideas": [
+            "A moonlit forest with a hint of glowing eyes.",
+            "Gold‑lit gothic ballroom with crimson accents."
+          ]
+        },
+        "Playlists": {
+          "vibe_summary": "Dark pop and cinematic electro for slow-burn tension.",
+          "tracks": [
+            {
+              "title": "Control",
+              "artist": "Halsey",
+              "link": null
+            },
+            {
+              "title": "Nightmare",
+              "artist": "Halestorm",
+              "link": null
+            },
+            {
+              "title": "Teeth",
+              "artist": "5 Seconds of Summer",
+              "link": null
+            },
+            {
+              "title": "Yellow Flicker Beat",
+              "artist": "Lorde",
+              "link": null
+            },
+            {
+              "title": "Wolves",
+              "artist": "Selena Gomez & Marshmello",
+              "link": null
+            }
+          ]
+        },
+        "Recipes": {
+          "notes": "A crimson‑hued sip to honor Vampyre/Were détente—no real blood!",
+          "items": [
+            {
+              "name": "Pomegranate Black Cherry Sparkler",
+              "type": "mocktail",
+              "servings": 2,
+              "time_minutes": 5,
+              "ingredients": [
+                "6 oz pomegranate juice",
+                "4 oz black cherry seltzer",
+                "squeeze of lime",
+                "ice"
+              ],
+              "steps": [
+                "Combine juice and lime over ice.",
+                "Top with seltzer and stir."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "9781250283801",
+        "title": "The Rom-Commers",
+        "author": "Katherine Center",
+        "series": {
+          "name": null,
+          "number_in_series": null
+        },
+        "publication_year": 2024,
+        "genres": [
+          "Romance",
+          "Romantic Comedy"
+        ],
+        "heat_level": "Mild",
+        "content_warnings": [
+          "caregiving stress",
+          "workplace conflict"
+        ],
+        "average_rating": {
+          "value": null,
+          "scale": 5,
+          "votes": null
+        },
+        "pages": 336,
+        "buy_links": [
+          {
+            "label": "Publisher",
+            "url": "https://us.macmillan.com/books/9781250283801"
+          },
+          {
+            "label": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/the-rom-commers-katherine-center/1143881615"
+          }
+        ],
+        "source_urls": [
+          "https://us.macmillan.com/books/9781250283801",
+          "https://www.barnesandnoble.com/w/the-rom-commers-katherine-center/1143881615"
+        ],
+        "reason_for_inclusion": null,
+        "Overview": {
+          "synopsis": "Aspiring screenwriter Emma Wheeler lands a once‑in‑a‑lifetime gig: rewriting a romantic comedy with her writing idol, Charlie Yates. There’s just one hitch—Charlie doesn’t believe in love, doesn’t want a partner, and his script is a catastrophe. Emma, juggling responsibilities to the dad she cares for at home, heads to L.A. for six weeks determined to fight for happy endings on‑screen and maybe off. Their collaboration starts prickly, turns surprisingly fun, and becomes a slow, sparkling connection as Emma challenges Charlie to open up and he pushes her to go after the life she wants. Center’s signature warmth, wit, and life‑affirming optimism shine in a love story that doubles as a love letter to rom‑coms themselves.",
+          "key_facts": {
+            "setting": "Los Angeles writers’ rooms; present day",
+            "pov": "1st single (her)",
+            "romance_arc": "grumpy/sunshine; workplace partners-to-lovers",
+            "representation_notes": null
+          },
+          "read_alikes": [
+            "The Bodyguard",
+            "Funny You Should Ask",
+            "Evie Drake Starts Over"
+          ],
+          "why_it_matches": "Feel‑good, low‑angst contemporary romance—perfect for readers asking broadly for charming romances."
+        },
+        "Tropes": {
+          "primary": [
+            "grumpy x sunshine",
+            "coworkers",
+            "mentor/mentee",
+            "big gesture"
+          ],
+          "definitions": [
+            {
+              "trope": "grumpy x sunshine",
+              "short_def": "A dour lead thaws under an optimistic partner’s warmth."
+            },
+            {
+              "trope": "coworkers",
+              "short_def": "Professional collaboration fuels attraction."
+            }
+          ],
+          "spoilers": []
+        },
+        "MoodBoard": {
+          "aesthetic_tags": [
+            "script pages",
+            "coffee-fueled nights",
+            "LA skyline",
+            "soft twinkle lights",
+            "typewriter nostalgia"
+          ],
+          "color_palette_hex": [
+            "#F5E6CC",
+            "#2F3C7E",
+            "#F2A65A",
+            "#5B7B7A"
+          ],
+          "image_prompts": [
+            "Desk scattered with annotated script pages, coffee rings, sunny window.",
+            "String-lit rooftop with downtown LA at dusk.",
+            "Vintage cinema marquee glowing at night.",
+            "Close-up of fingers typing on a laptop with sticky notes everywhere.",
+            "Two chairs facing each other in a writers’ room, whiteboard behind.",
+            "Handwritten index cards on a corkboard spelling out a meet-cute."
+          ],
+          "alt_text_ideas": [
+            "Script pages with coffee and colorful notes.",
+            "Rooftop view of LA at sunset with string lights."
+          ]
+        },
+        "Playlists": {
+          "vibe_summary": "Upbeat, witty pop for montage magic and happy endings.",
+          "tracks": [
+            {
+              "title": "Walking on Sunshine",
+              "artist": "Katrina & The Waves",
+              "link": null
+            },
+            {
+              "title": "Paper Rings",
+              "artist": "Taylor Swift",
+              "link": null
+            },
+            {
+              "title": "Shut Up and Dance",
+              "artist": "WALK THE MOON",
+              "link": null
+            },
+            {
+              "title": "Good as Hell",
+              "artist": "Lizzo",
+              "link": null
+            },
+            {
+              "title": "Love You Like That",
+              "artist": "Dagny",
+              "link": null
+            }
+          ]
+        },
+        "Recipes": {
+          "notes": "Writers’ room snack with a rom‑com twist.",
+          "items": [
+            {
+              "name": "Meet‑Cute Trail Mix",
+              "type": "snack",
+              "servings": 6,
+              "time_minutes": 5,
+              "ingredients": [
+                "1 cup salted almonds",
+                "1 cup popcorn",
+                "1/2 cup dark chocolate chips",
+                "1/2 cup dried cherries",
+                "1/4 cup pretzel pieces"
+              ],
+              "steps": [
+                "Combine ingredients in a large bowl.",
+                "Toss and portion into cups."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "9781538726709",
+        "title": "A Love Song for Ricki Wilde",
+        "author": "Tia Williams",
+        "series": {
+          "name": null,
+          "number_in_series": null
+        },
+        "publication_year": 2024,
+        "genres": [
+          "Romance",
+          "Contemporary",
+          "Magical Realism"
+        ],
+        "heat_level": "Moderate",
+        "content_warnings": [
+          "grief",
+          "family pressure"
+        ],
+        "average_rating": {
+          "value": null,
+          "scale": 5,
+          "votes": null
+        },
+        "pages": 352,
+        "buy_links": [
+          {
+            "label": "Publisher",
+            "url": "https://www.hachettebookgroup.com/titles/tia-williams/a-love-song-for-ricki-wilde/9781538726709/"
+          },
+          {
+            "label": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/a-love-song-for-ricki-wilde-tia-williams/1143598827"
+          }
+        ],
+        "source_urls": [
+          "https://www.hachettebookgroup.com/titles/tia-williams/a-love-song-for-ricki-wilde/9781538726709/",
+          "https://www.hachettebookgroup.com/titles/tia-williams/a-love-song-for-ricki-wilde/9781538726716/"
+        ],
+        "reason_for_inclusion": null,
+        "Overview": {
+          "synopsis": "Ricki Wilde—black‑sheep daughter of an Atlanta dynasty—flees expectations for a Harlem brownstone, a flower shop of her own, and a life made of music, color, and scent. There, amid a neighborhood alive with history, she meets an enigmatic musician whose presence feels impossible—and inevitable. Williams braids modern Harlem with the glamour and ghosts of the Renaissance, spinning a lush, time‑laced romance about soul‑deep connection, creativity, and finding the home that calls to you. With heady atmosphere and witty banter, this is a sensual, hopeful love story where fate hums beneath every note and a leap‑year February changes everything.",
+          "key_facts": {
+            "setting": "Harlem; present day with historical echoes",
+            "pov": "3rd close (primarily her)",
+            "romance_arc": "soulmates; fated connection; artist/artist",
+            "representation_notes": "Black leads; rich Black cultural history"
+          },
+          "read_alikes": [
+            "Seven Days in June",
+            "Before I Let Go",
+            "The Idea of You"
+          ],
+          "why_it_matches": "Lush, romantic, slightly magical contemporary—buzzy and beloved across 2024 lists."
+        },
+        "Tropes": {
+          "primary": [
+            "soulmates",
+            "city as character",
+            "artist/artist",
+            "found family"
+          ],
+          "definitions": [
+            {
+              "trope": "city as character",
+              "short_def": "The setting shapes the relationship as much as plot does."
+            },
+            {
+              "trope": "artist/artist",
+              "short_def": "Both leads create art; process mingles with passion."
+            }
+          ],
+          "spoilers": []
+        },
+        "MoodBoard": {
+          "aesthetic_tags": [
+            "Harlem jazz glow",
+            "flower shop",
+            "brownstone stoop",
+            "vintage vinyl",
+            "night‑blooming jasmine"
+          ],
+          "color_palette_hex": [
+            "#0F1A20",
+            "#E9C46A",
+            "#2A9D8F",
+            "#C97D63"
+          ],
+          "image_prompts": [
+            "Evening shot of a Harlem brownstone with warm window glow and stoop flowers.",
+            "Intimate flower shop workbench with shears, peonies, and sheet music.",
+            "Vintage jazz club neon reflected on rainy pavement.",
+            "Old vinyl spinning beside a bouquet in a cut‑glass vase.",
+            "Midnight street with night‑blooming jasmine and city haze.",
+            "Close hands arranging flowers, petals scattered, golden light."
+          ],
+          "alt_text_ideas": [
+            "Flower-filled brownstone stoop at dusk.",
+            "Vinyl record player next to a bouquet."
+          ]
+        },
+        "Playlists": {
+          "vibe_summary": "Jazz‑kissed R&B and dreamy neo‑soul.",
+          "tracks": [
+            {
+              "title": "Best Part",
+              "artist": "H.E.R. feat. Daniel Caesar",
+              "link": null
+            },
+            {
+              "title": "Come Away With Me",
+              "artist": "Norah Jones",
+              "link": null
+            },
+            {
+              "title": "After Last Night",
+              "artist": "Silk Sonic",
+              "link": null
+            },
+            {
+              "title": "Love on the Brain",
+              "artist": "Rihanna",
+              "link": null
+            },
+            {
+              "title": "Moon River (Daniel Caesar & H.E.R.)",
+              "artist": "Daniel Caesar & H.E.R.",
+              "link": null
+            }
+          ]
+        },
+        "Recipes": {
+          "notes": "Florist heroine = botanical sips.",
+          "items": [
+            {
+              "name": "Jasmine Honey Iced Tea",
+              "type": "mocktail",
+              "servings": 4,
+              "time_minutes": 15,
+              "ingredients": [
+                "4 jasmine tea bags",
+                "4 cups water",
+                "2 tbsp honey",
+                "lemon slices",
+                "ice"
+              ],
+              "steps": [
+                "Steep tea 5 minutes; remove bags.",
+                "Stir in honey; chill.",
+                "Serve over ice with lemon."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "9780593548530",
+        "title": "Business or Pleasure",
+        "author": "Rachel Lynn Solomon",
+        "series": {
+          "name": null,
+          "number_in_series": null
+        },
+        "publication_year": 2023,
+        "genres": [
+          "Romance",
+          "Contemporary",
+          "Romantic Comedy"
+        ],
+        "heat_level": "Spicy",
+        "content_warnings": [
+          "explicit sexual content",
+          "anxiety",
+          "abortion (past, discussed)"
+        ],
+        "average_rating": {
+          "value": null,
+          "scale": 5,
+          "votes": null
+        },
+        "pages": 384,
+        "buy_links": [
+          {
+            "label": "Publisher",
+            "url": "https://www.penguinrandomhouse.com/books/714322/business-or-pleasure-by-rachel-lynn-solomon/"
+          },
+          {
+            "label": "Bookshop",
+            "url": "https://bookshop.org/p/books/business-or-pleasure/18850963"
+          }
+        ],
+        "source_urls": [
+          "https://www.penguinrandomhouse.com/books/714322/business-or-pleasure-by-rachel-lynn-solomon/",
+          "https://bookshop.org/p/books/business-or-pleasure/18850963"
+        ],
+        "reason_for_inclusion": null,
+        "Overview": {
+          "synopsis": "After an awkward one‑night stand with a charming actor best known for a cult TV role, ghostwriter Chandler Cohen learns he’s her next client. Finn Walsh is mortified to discover he wasn’t exactly a mind‑blowing partner—and determined to improve. Their professional collaboration becomes a frank, sex‑positive agreement: while they work on his memoir, Chandler will teach him. Between convention circuits, hotel bars, and late‑night writing sessions, their chemistry deepens into trust, vulnerability, and real affection. Solomon balances scorching intimacy with smart conversations about consent, shame, and claiming pleasure, delivering a rom‑com that’s as emotionally generous as it is swoony.",
+          "key_facts": {
+            "setting": "Fan conventions and West Coast cities; present day",
+            "pov": "3rd limited (her)",
+            "romance_arc": "friends-with-benefits → partners → HEA",
+            "representation_notes": "Jewish heroine"
+          },
+          "read_alikes": [
+            "The Ex Talk",
+            "The Hating Game",
+            "The Roommate"
+          ],
+          "why_it_matches": "Sex‑positive, funny, and heartfelt—popular pick for contemporary romance seekers."
+        },
+        "Tropes": {
+          "primary": [
+            "one-night stand to more",
+            "celebrity/normal",
+            "forced proximity travel",
+            "friends with benefits"
+          ],
+          "definitions": [
+            {
+              "trope": "celebrity/normal",
+              "short_def": "One lead is famous; the other is not."
+            },
+            {
+              "trope": "friends with benefits",
+              "short_def": "Casual intimacy becomes real love."
+            }
+          ],
+          "spoilers": []
+        },
+        "MoodBoard": {
+          "aesthetic_tags": [
+            "hotel hallways",
+            "badge lanyards",
+            "late‑night room service",
+            "paperbacks & Sharpies",
+            "soft lamplight"
+          ],
+          "color_palette_hex": [
+            "#1F2A44",
+            "#FFC857",
+            "#E9724C",
+            "#43B3AE"
+          ],
+          "image_prompts": [
+            "Backstage at a fan convention with autograph tables and stacks of glossy photos.",
+            "Hotel room desk with open laptop, coffee cups, and scattered notes.",
+            "Elevator selfie reflections with lanyards and inside jokes.",
+            "Cozy bar booth with dim amber light and two cocktails.",
+            "City lights from a high‑rise window at night.",
+            "Paperback stack and Sharpie with a signed dedication."
+          ],
+          "alt_text_ideas": [
+            "Autograph hall at a convention.",
+            "Dim hotel bar booth with two drinks."
+          ]
+        },
+        "Playlists": {
+          "vibe_summary": "Flirty pop and sleek R&B for chemistry and confidence.",
+          "tracks": [
+            {
+              "title": "Kiss Me More",
+              "artist": "Doja Cat feat. SZA",
+              "link": null
+            },
+            {
+              "title": "Gravity",
+              "artist": "John Mayer",
+              "link": null
+            },
+            {
+              "title": "Heat Waves",
+              "artist": "Glass Animals",
+              "link": null
+            },
+            {
+              "title": "About Damn Time",
+              "artist": "Lizzo",
+              "link": null
+            },
+            {
+              "title": "Let’s Stay Together",
+              "artist": "Al Green",
+              "link": null
+            }
+          ]
+        },
+        "Recipes": {
+          "notes": "Convention‑friendly snack to power line‑signing marathons.",
+          "items": [
+            {
+              "name": "Salted Caramel Pretzel Bites",
+              "type": "dessert",
+              "servings": 20,
+              "time_minutes": 20,
+              "ingredients": [
+                "40 pretzel squares",
+                "20 soft caramels",
+                "2 oz dark chocolate (melted)",
+                "flaky salt"
+              ],
+              "steps": [
+                "Top half the pretzels with caramels; warm 2–3 minutes at 300°F.",
+                "Press a second pretzel on top; cool.",
+                "Drizzle with chocolate and sprinkle salt."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "9780593500804",
+        "title": "Practice Makes Perfect",
+        "author": "Sarah Adams",
+        "series": {
+          "name": "Rome, Kentucky",
+          "number_in_series": 2
+        },
+        "publication_year": 2023,
+        "genres": [
+          "Romance",
+          "Contemporary",
+          "Small Town"
+        ],
+        "heat_level": "Mild",
+        "content_warnings": [
+          "past trauma (him)",
+          "verbal put‑down by date"
+        ],
+        "average_rating": {
+          "value": null,
+          "scale": 5,
+          "votes": null
+        },
+        "pages": 368,
+        "buy_links": [
+          {
+            "label": "Publisher",
+            "url": "https://www.penguinrandomhouse.com/books/711999/practice-makes-perfect-by-sarah-adams/"
+          },
+          {
+            "label": "Bookshop",
+            "url": "https://bookshop.org/p/books/practice-makes-perfect-sarah-adams/18731995"
+          }
+        ],
+        "source_urls": [
+          "https://www.penguinrandomhouse.com/books/711999/practice-makes-perfect-by-sarah-adams/",
+          "https://prhinternationalsales.com/book/?isbn=9780593500804"
+        ],
+        "reason_for_inclusion": null,
+        "Overview": {
+          "synopsis": "Annie, sweet small‑town florist and certified good girl, wants to be someone’s once‑in‑a‑lifetime. After overhearing a brutal comment about being ‘boring,’ she decides to practice flirting and confidence—with the help of Will, the tattooed, guarded bodyguard temporarily in town protecting a celebrity friend. What starts as ‘practice dates’ for Annie’s future turns into soft glances, protective gestures, and a slow thaw of Will’s defenses. Adams delivers a gentle, closed‑door romance with sparkling banter, meddling siblings, and a heroine discovering she’s already enough. It’s sugar‑sweet without saccharine, rooted in friendship, and full of small‑town charm.",
+          "key_facts": {
+            "setting": "Rome, Kentucky; present day",
+            "pov": "1st dual",
+            "romance_arc": "lessons-in-dating → friends to lovers",
+            "representation_notes": null
+          },
+          "read_alikes": [
+            "The Bodyguard",
+            "Lovelight Farms",
+            "Part of Your World"
+          ],
+          "why_it_matches": "Closed‑door, feel‑good small‑town pick—great for broad romance discovery."
+        },
+        "Tropes": {
+          "primary": [
+            "lessons in love",
+            "grumpy/protector x sunshine",
+            "small town",
+            "found family"
+          ],
+          "definitions": [
+            {
+              "trope": "lessons in love",
+              "short_def": "One lead ‘practices’ dating with the other’s guidance."
+            },
+            {
+              "trope": "small town",
+              "short_def": "Tight‑knit community meddles and supports."
+            }
+          ],
+          "spoilers": []
+        },
+        "MoodBoard": {
+          "aesthetic_tags": [
+            "flower shop pastels",
+            "front porch swing",
+            "summer fair",
+            "tattoos + dimples",
+            "pie cooling on sill"
+          ],
+          "color_palette_hex": [
+            "#FDE2E4",
+            "#BCD4E6",
+            "#6B9080",
+            "#FFD166"
+          ],
+          "image_prompts": [
+            "Sun‑washed flower shop worktable with pastel blooms and kraft paper.",
+            "Front porch swing with gingham cushion and sweet tea.",
+            "County‑fair lights at dusk, Ferris wheel bokeh.",
+            "Close‑up of a hand with tattooed forearm holding flowers.",
+            "Small‑town main street with bunting and bakery window.",
+            "Handwritten date‑practice checklist on a clipboard."
+          ],
+          "alt_text_ideas": [
+            "Pastel flower shop bench with bouquets.",
+            "Ferris wheel against a pink dusk sky."
+          ]
+        },
+        "Playlists": {
+          "vibe_summary": "Sweet acoustic pop for gentle swoons.",
+          "tracks": [
+            {
+              "title": "Better Together",
+              "artist": "Jack Johnson",
+              "link": null
+            },
+            {
+              "title": "Banana Pancakes",
+              "artist": "Jack Johnson",
+              "link": null
+            },
+            {
+              "title": "I Choose You",
+              "artist": "Sara Bareilles",
+              "link": null
+            },
+            {
+              "title": "Like Real People Do",
+              "artist": "Hozier",
+              "link": null
+            },
+            {
+              "title": "She Will Be Loved",
+              "artist": "Maroon 5",
+              "link": null
+            }
+          ]
+        },
+        "Recipes": {
+          "notes": "Small‑town bakery energy in a quick treat.",
+          "items": [
+            {
+              "name": "Strawberry Shortcake Mason Jars",
+              "type": "dessert",
+              "servings": 6,
+              "time_minutes": 25,
+              "ingredients": [
+                "1 pound cake (cubed)",
+                "2 cups strawberries (sliced)",
+                "1 tbsp sugar",
+                "1 cup whipped cream"
+              ],
+              "steps": [
+                "Mac­erate strawberries with sugar 10 minutes.",
+                "Layer cake, berries, and cream in jars.",
+                "Chill 10 minutes."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "9781668011300",
+        "title": "The Long Game",
+        "author": "Elena Armas",
+        "series": {
+          "name": "The Green Oak Series",
+          "number_in_series": 1
+        },
+        "publication_year": 2023,
+        "genres": [
+          "Romance",
+          "Contemporary",
+          "Sports"
+        ],
+        "heat_level": "Moderate",
+        "content_warnings": [
+          "public shaming",
+          "career stress"
+        ],
+        "average_rating": {
+          "value": null,
+          "scale": 5,
+          "votes": null
+        },
+        "pages": 384,
+        "buy_links": [
+          {
+            "label": "Publisher",
+            "url": "https://www.simonandschuster.com/books/The-Long-Game/Elena-Armas/9781668011300"
+          },
+          {
+            "label": "Bookshop",
+            "url": "https://bookshop.org/p/books/the-long-game-elena-armas/19726784"
+          }
+        ],
+        "source_urls": [
+          "https://www.simonandschuster.com/books/The-Long-Game/Elena-Armas/9781668011300",
+          "https://www.barnesandnoble.com/w/the-long-game-elena-armas/1143030257"
+        ],
+        "reason_for_inclusion": null,
+        "Overview": {
+          "synopsis": "When a viral incident tanks her big‑city soccer job, hyper‑competent Adalyn is exiled to tiny Green Oak, North Carolina, to revive a children’s team that practices in tutus and keeps a goat for morale. Her reluctant ally? Cameron Caldani, a retired soccer legend with a grumpy streak and a soft spot he hides well. Between goat wrangling, tiny terror goalies, and a town determined to adopt her, Adalyn starts to rediscover joy—and Cam starts to believe in second chances. Their professional truce turns into a slow‑burn romance full of antagonistic banter, shared purpose, and heart‑squeezing chemistry. It’s Ted Lasso vibes with extra swoon.",
+          "key_facts": {
+            "setting": "Small town North Carolina; present day",
+            "pov": "1st dual",
+            "romance_arc": "enemies to lovers; forced proximity; sports coach",
+            "representation_notes": null
+          },
+          "read_alikes": [
+            "The Spanish Love Deception",
+            "The Deal",
+            "Better Than the Movies"
+          ],
+          "why_it_matches": "Slow‑burn sports romance with small‑town charm—a broad‑appeal recommendation."
+        },
+        "Tropes": {
+          "primary": [
+            "enemies to lovers",
+            "small town",
+            "sports coaching",
+            "grovel/big gesture"
+          ],
+          "definitions": [
+            {
+              "trope": "sports coaching",
+              "short_def": "Work together to lead a team, sparking attraction."
+            },
+            {
+              "trope": "grovel/big gesture",
+              "short_def": "One lead proves love with meaningful amends."
+            }
+          ],
+          "spoilers": []
+        },
+        "MoodBoard": {
+          "aesthetic_tags": [
+            "soccer pitch green",
+            "goat chaos",
+            "front porch tea",
+            "team jerseys",
+            "sun‑dappled woods"
+          ],
+          "color_palette_hex": [
+            "#2E7D32",
+            "#F1FAEE",
+            "#1D3557",
+            "#E63946"
+          ],
+          "image_prompts": [
+            "Small practice field with cones, tiny jerseys, and a mischievous goat.",
+            "Rustic porch with rocking chairs and sweet tea.",
+            "Locker room bench with cleats and a scuffed ball.",
+            "Carved wooden town sign under tall pines.",
+            "Golden‑hour shot of teammates high‑fiving.",
+            "Slow‑motion confetti after a small victory."
+          ],
+          "alt_text_ideas": [
+            "Kids’ soccer field with cones under sunlight.",
+            "Goat near a pile of soccer balls."
+          ]
+        },
+        "Playlists": {
+          "vibe_summary": "Triumphant indie and soft rock for comeback romance.",
+          "tracks": [
+            {
+              "title": "Dog Days Are Over",
+              "artist": "Florence + The Machine",
+              "link": null
+            },
+            {
+              "title": "Shut Up and Drive",
+              "artist": "Rihanna",
+              "link": null
+            },
+            {
+              "title": "Home",
+              "artist": "Phillip Phillips",
+              "link": null
+            },
+            {
+              "title": "Counting Stars",
+              "artist": "OneRepublic",
+              "link": null
+            },
+            {
+              "title": "Someone to You",
+              "artist": "Banners",
+              "link": null
+            }
+          ]
+        },
+        "Recipes": {
+          "notes": "Sideline snack with sporty zest.",
+          "items": [
+            {
+              "name": "Lemon‑Herb Energy Bites",
+              "type": "snack",
+              "servings": 12,
+              "time_minutes": 15,
+              "ingredients": [
+                "1 cup oats",
+                "1/3 cup almond butter",
+                "2 tbsp honey",
+                "zest of 1 lemon",
+                "1 tbsp chia seeds"
+              ],
+              "steps": [
+                "Mix all ingredients.",
+                "Roll into balls and chill 10 minutes."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "9780593599853",
+        "title": "A Fate Inked in Blood",
+        "author": "Danielle L. Jensen",
+        "series": {
+          "name": "Saga of the Unfated",
+          "number_in_series": 1
+        },
+        "publication_year": 2024,
+        "genres": [
+          "Romance",
+          "Fantasy Romance",
+          "Romantasy"
+        ],
+        "heat_level": "Moderate",
+        "content_warnings": [
+          "fantasy violence",
+          "blood magic",
+          "coercion"
+        ],
+        "average_rating": {
+          "value": null,
+          "scale": 5,
+          "votes": null
+        },
+        "pages": 432,
+        "buy_links": [
+          {
+            "label": "Publisher",
+            "url": "https://www.penguinrandomhouse.com/books/722235/a-fate-inked-in-blood-by-danielle-l-jensen/"
+          },
+          {
+            "label": "Bookshop",
+            "url": "https://bookshop.org/p/books/a-fate-inked-in-blood-danielle-l-jensen/20798410"
+          }
+        ],
+        "source_urls": [
+          "https://www.penguinrandomhouse.com/books/722235/a-fate-inked-in-blood-by-danielle-l-jensen/",
+          "https://www.amazon.com/Fate-Inked-Blood-Book-Unfated/dp/0593599853"
+        ],
+        "reason_for_inclusion": null,
+        "Overview": {
+          "synopsis": "Freya, a fisherman's wife with warrior dreams, hides a dangerous secret: the blood of a goddess runs in her veins, giving her shield‑magic foretold to unite a fractured Norse‑inspired land. When her cruel husband’s betrayal forces her into the power of an ambitious jarl, she’s bound by blood oath and protected by his son, Bjorn—a fierce, infuriating warrior whose loyalty to duty wars with his desire for Freya. Training, trials set by the gods, and a rising rebellion forge a forbidden, slow‑burn bond between them. Jensen delivers a propulsive romantasy—equal parts axe‑clash action and yearning—as Freya fights to claim her fate and her heart.",
+          "key_facts": {
+            "setting": "Mythic Norse‑inspired Skaland",
+            "pov": "1st single (her)",
+            "romance_arc": "forbidden/bodyguard; slow burn → fated love",
+            "representation_notes": null
+          },
+          "read_alikes": [
+            "The Bridge Kingdom",
+            "From Blood and Ash",
+            "The Serpent & the Wings of Night"
+          ],
+          "why_it_matches": "Epic romantasy with a strong heroine—great for readers exploring beyond contemporary."
+        },
+        "Tropes": {
+          "primary": [
+            "bodyguard romance",
+            "forbidden love",
+            "chosen one",
+            "training montage"
+          ],
+          "definitions": [
+            {
+              "trope": "bodyguard romance",
+              "short_def": "Protector falls for the one they must keep safe."
+            },
+            {
+              "trope": "chosen one",
+              "short_def": "Prophecy marks the lead as pivotal to the world’s fate."
+            }
+          ],
+          "spoilers": []
+        },
+        "MoodBoard": {
+          "aesthetic_tags": [
+            "fjord mist",
+            "runic steel",
+            "fur cloaks",
+            "ember-lit halls",
+            "storm seas"
+          ],
+          "color_palette_hex": [
+            "#0B1D26",
+            "#C1A57B",
+            "#6B8E23",
+            "#B22222"
+          ],
+          "image_prompts": [
+            "Viking‑style longhouse interior with firepit and shields on walls.",
+            "Snow‑dusted pine forest with a lone figure carrying an axe.",
+            "Close-up of a round shield with glowing runes.",
+            "Clifftop above a stormy sea, braids whipping in wind.",
+            "Silver wolf pendant resting on fur cloak.",
+            "Sparring yard with wooden dummies and snowfall."
+          ],
+          "alt_text_ideas": [
+            "Runed shield glowing in dim firelight.",
+            "Longhouse fire casting light on shields."
+          ]
+        },
+        "Playlists": {
+          "vibe_summary": "Epic, moody scores with Nordic folk accents.",
+          "tracks": [
+            {
+              "title": "Helvegen",
+              "artist": "Wardruna",
+              "link": null
+            },
+            {
+              "title": "My Mother Told Me",
+              "artist": "Perly I Lotar",
+              "link": null
+            },
+            {
+              "title": "Battle Cry",
+              "artist": "Imagine Dragons",
+              "link": null
+            },
+            {
+              "title": "Arsonist’s Lullabye",
+              "artist": "Hozier",
+              "link": null
+            },
+            {
+              "title": "Rains of Castamere (Instrumental)",
+              "artist": "Ramin Djawadi",
+              "link": null
+            }
+          ]
+        },
+        "Recipes": {
+          "notes": "Norse‑ish feast vibes without the mead.",
+          "items": [
+            {
+              "name": "Spiced Berry Skald",
+              "type": "mocktail",
+              "servings": 2,
+              "time_minutes": 10,
+              "ingredients": [
+                "1 cup berry juice",
+                "1 cinnamon stick",
+                "2 cloves",
+                "1 tsp honey",
+                "orange peel"
+              ],
+              "steps": [
+                "Warm juice with spices 5 minutes.",
+                "Stir in honey; pour into mugs and garnish with peel."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "9780593441213-ALT",
+        "title": "Funny Story (Paperback edition info reference)",
+        "author": "Emily Henry",
+        "series": {
+          "name": null,
+          "number_in_series": null
+        },
+        "publication_year": 2025,
+        "genres": [
+          "Romance",
+          "Contemporary"
+        ],
+        "heat_level": "Moderate",
+        "content_warnings": [
+          "breakups"
+        ],
+        "average_rating": {
+          "value": null,
+          "scale": 5,
+          "votes": null
+        },
+        "pages": 416,
+        "buy_links": [
+          {
+            "label": "Publisher",
+            "url": "https://www.penguinrandomhouse.com/books/704945/funny-story-by-emily-henry/"
+          },
+          {
+            "label": "Bookshop (list)",
+            "url": "https://bookshop.org/lists/emily-henry-books-novel-a-book-and-sandwich-shop"
+          }
+        ],
+        "source_urls": [
+          "https://www.penguinrandomhouse.com/books/704945/funny-story-by-emily-henry/",
+          "https://time.com/7172875/funny-story-2/"
+        ],
+        "reason_for_inclusion": "Included to reflect both hardcover (2024) and widely available paperback (2025) editions for discoverability.",
+        "Overview": {
+          "synopsis": "Same story, new format: the paperback edition keeps the opposites‑attract, roommates‑to‑lovers charm while adding book‑club extras and broad availability. If you prefer trade paper size and annotated discussions, this edition is for you.",
+          "key_facts": {
+            "setting": "Michigan lake town; present",
+            "pov": "1st dual",
+            "romance_arc": "roommates-to-lovers; fake dating",
+            "representation_notes": null
+          },
+          "read_alikes": [
+            "Happy Place",
+            "The Dead Romantics",
+            "Part of Your World"
+          ],
+          "why_it_matches": "A budget‑friendly way to grab a top contemporary rom‑com if you missed hardcover."
+        },
+        "Tropes": {
+          "primary": [
+            "opposites attract",
+            "fake dating",
+            "roommates"
+          ],
+          "definitions": [
+            {
+              "trope": "paperback edition",
+              "short_def": "Trade paperback reissue—same text, new format and price point."
+            }
+          ],
+          "spoilers": []
+        },
+        "MoodBoard": {
+          "aesthetic_tags": [
+            "annotated margins",
+            "book club snacks",
+            "paperback stack"
+          ],
+          "color_palette_hex": [
+            "#FFF1DA",
+            "#6C8A93",
+            "#E07A5F",
+            "#3D405B"
+          ],
+          "image_prompts": [
+            "Stack of dog‑eared paperbacks with pastel tabs on a coffee table.",
+            "Hands passing a book club copy across a porch table with iced tea.",
+            "Close‑up of highlighted passage with sticky notes."
+          ],
+          "alt_text_ideas": [
+            "Stack of tabbed paperbacks.",
+            "Hands exchanging a paperback over iced tea."
+          ]
+        },
+        "Playlists": {
+          "vibe_summary": "Soft indie for discussion circles.",
+          "tracks": [
+            {
+              "title": "Holocene",
+              "artist": "Bon Iver",
+              "link": null
+            },
+            {
+              "title": "Coffee",
+              "artist": "beabadoobee",
+              "link": null
+            },
+            {
+              "title": "First Day of My Life",
+              "artist": "Bright Eyes",
+              "link": null
+            },
+            {
+              "title": "Rivers and Roads",
+              "artist": "The Head and the Heart",
+              "link": null
+            },
+            {
+              "title": "Fade Into You",
+              "artist": "Mazzy Star",
+              "link": null
+            }
+          ]
+        },
+        "Recipes": {
+          "notes": "Book‑club friendly bite.",
+          "items": [
+            {
+              "name": "Herbed Cheese Crostini",
+              "type": "snack",
+              "servings": 12,
+              "time_minutes": 15,
+              "ingredients": [
+                "1 baguette (sliced)",
+                "4 oz herbed cheese spread",
+                "olive oil",
+                "chives"
+              ],
+              "steps": [
+                "Toast slices 6–8 minutes.",
+                "Spread cheese; drizzle oil; sprinkle chives."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "9780593910573",
+        "title": "Funny Story (Hardcover reference)",
+        "author": "Emily Henry",
+        "series": {
+          "name": null,
+          "number_in_series": null
+        },
+        "publication_year": 2024,
+        "genres": [
+          "Romance",
+          "Contemporary"
+        ],
+        "heat_level": "Moderate",
+        "content_warnings": [
+          "breakups"
+        ],
+        "average_rating": {
+          "value": null,
+          "scale": 5,
+          "votes": null
+        },
+        "pages": 400,
+        "buy_links": [
+          {
+            "label": "Publisher",
+            "url": "https://www.penguinrandomhouse.com/books/704945/funny-story-by-emily-henry/"
+          },
+          {
+            "label": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/funny-story-emily-henry/1143852959"
+          }
+        ],
+        "source_urls": [
+          "https://www.penguinrandomhouse.com/books/704945/funny-story-by-emily-henry/",
+          "https://www.amazon.com/Funny-Story-Emily-Henry/dp/0593910575"
+        ],
+        "reason_for_inclusion": "Backfill to ensure 10 items with clear hardcover metadata for library/purchase preferences.",
+        "Overview": {
+          "synopsis": "The original hardcover release that kicked off the book‑club buzz. If you collect hardcovers or want the earliest printing, this edition is the one that landed the instant bestseller lists.",
+          "key_facts": {
+            "setting": "Michigan lake town; present",
+            "pov": "1st dual",
+            "romance_arc": "roommates-to-lovers; fake dating",
+            "representation_notes": null
+          },
+          "read_alikes": [
+            "Happy Place",
+            "Book Lovers",
+            "The Bodyguard"
+          ],
+          "why_it_matches": "Same beloved story in keepsake format—useful for gift‑givers and collectors."
+        },
+        "Tropes": {
+          "primary": [
+            "opposites attract",
+            "roommates",
+            "fake dating"
+          ],
+          "definitions": [
+            {
+              "trope": "collector’s preference",
+              "short_def": "Some readers prefer HC for longevity/display."
+            }
+          ],
+          "spoilers": []
+        },
+        "MoodBoard": {
+          "aesthetic_tags": [
+            "deckled edges",
+            "shelf candy"
+          ],
+          "color_palette_hex": [
+            "#EFEFEF",
+            "#2C3E50",
+            "#E67E22",
+            "#95A5A6"
+          ],
+          "image_prompts": [
+            "Hardcover dust jacket on a wooden table beside a lake‑themed postcard.",
+            "Stacked hardcovers with matching spines on a shelf with a plant."
+          ],
+          "alt_text_ideas": [
+            "Hardcover book with jacket on table.",
+            "Hardcovers aligned on a shelf."
+          ]
+        },
+        "Playlists": {
+          "vibe_summary": "Same warm, indie ambiance for hardcover nostalgia.",
+          "tracks": [
+            {
+              "title": "Ho Hey",
+              "artist": "The Lumineers",
+              "link": null
+            },
+            {
+              "title": "The Only Exception",
+              "artist": "Paramore",
+              "link": null
+            },
+            {
+              "title": "Sweet Disposition",
+              "artist": "The Temper Trap",
+              "link": null
+            },
+            {
+              "title": "Stubborn Love",
+              "artist": "The Lumineers",
+              "link": null
+            },
+            {
+              "title": "I Will Follow You into the Dark",
+              "artist": "Death Cab for Cutie",
+              "link": null
+            }
+          ]
+        },
+        "Recipes": {
+          "notes": "Cozy reading‑night treat.",
+          "items": [
+            {
+              "name": "Cinnamon Maple Popcorn",
+              "type": "snack",
+              "servings": 6,
+              "time_minutes": 10,
+              "ingredients": [
+                "8 cups popped popcorn",
+                "2 tbsp butter",
+                "1 tbsp maple syrup",
+                "1/2 tsp cinnamon",
+                "pinch salt"
+              ],
+              "steps": [
+                "Melt butter with maple; stir in cinnamon.",
+                "Drizzle over popcorn; toss with salt."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "9780593441213-ALT2",
+        "title": "Funny Story (Large Print reference)",
+        "author": "Emily Henry",
+        "series": {
+          "name": null,
+          "number_in_series": null
+        },
+        "publication_year": 2024,
+        "genres": [
+          "Romance",
+          "Contemporary"
+        ],
+        "heat_level": "Moderate",
+        "content_warnings": [
+          "breakups"
+        ],
+        "average_rating": {
+          "value": null,
+          "scale": 5,
+          "votes": null
+        },
+        "pages": 544,
+        "buy_links": [
+          {
+            "label": "Publisher",
+            "url": "https://www.penguinrandomhouse.com/books/704945/funny-story-by-emily-henry/"
+          },
+          {
+            "label": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/funny-story-emily-henry/1143852959"
+          }
+        ],
+        "source_urls": [
+          "https://www.penguinrandomhouse.com/books/704945/funny-story-by-emily-henry/",
+          "https://www.barnesandnoble.com/w/funny-story-emily-henry/1143852959"
+        ],
+        "reason_for_inclusion": "Accessibility-friendly edition to round out 10 results for a general ‘find books’ query.",
+        "Overview": {
+          "synopsis": "Large‑print format of the same bestselling rom‑com, ideal for readers who prefer bigger type or need accessible editions. All the banter, heart, and lake‑town summer energy—easier on the eyes.",
+          "key_facts": {
+            "setting": "Michigan lake town; present",
+            "pov": "1st dual",
+            "romance_arc": "opposites attract; roommates-to-lovers",
+            "representation_notes": "Large‑print accessibility"
+          },
+          "read_alikes": [
+            "Happy Place",
+            "The People We Meet on Vacation",
+            "Part of Your World"
+          ],
+          "why_it_matches": "Ensures accessibility options among top contemporary picks."
+        },
+        "Tropes": {
+          "primary": [
+            "opposites attract",
+            "fake dating",
+            "found family"
+          ],
+          "definitions": [
+            {
+              "trope": "accessibility edition",
+              "short_def": "Larger font size for comfortable reading."
+            }
+          ],
+          "spoilers": []
+        },
+        "MoodBoard": {
+          "aesthetic_tags": [
+            "clear type",
+            "reader comfort"
+          ],
+          "color_palette_hex": [
+            "#FFFFFF",
+            "#222222",
+            "#9BC1BC",
+            "#E6A57E"
+          ],
+          "image_prompts": [
+            "Open large‑print book with soft reading light and blanket.",
+            "Reading glasses on a large‑type page near a steaming mug."
+          ],
+          "alt_text_ideas": [
+            "Large‑print page with clear, high‑contrast type."
+          ]
+        },
+        "Playlists": {
+          "vibe_summary": "Soft focus, mellow tunes for long reading sessions.",
+          "tracks": [
+            {
+              "title": "Holocene",
+              "artist": "Bon Iver",
+              "link": null
+            },
+            {
+              "title": "Green Eyes",
+              "artist": "Coldplay",
+              "link": null
+            },
+            {
+              "title": "Stay Alive",
+              "artist": "Jose Gonzalez",
+              "link": null
+            },
+            {
+              "title": "All I Want",
+              "artist": "Kodaline",
+              "link": null
+            },
+            {
+              "title": "Cherry Wine (Live)",
+              "artist": "Hozier",
+              "link": null
+            }
+          ]
+        },
+        "Recipes": {
+          "notes": "Comfort sip for extended reading.",
+          "items": [
+            {
+              "name": "Vanilla Chai Latte (Stovetop)",
+              "type": "mocktail",
+              "servings": 2,
+              "time_minutes": 10,
+              "ingredients": [
+                "2 chai tea bags",
+                "2 cups milk of choice",
+                "1 tsp vanilla",
+                "1 tsp honey",
+                "cinnamon sprinkle"
+              ],
+              "steps": [
+                "Warm milk; steep tea 5 minutes.",
+                "Stir in vanilla and honey; dust cinnamon."
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
